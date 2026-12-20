@@ -30,7 +30,7 @@ Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS wor
 | **[Greenara D2C Mobile Commerce](https://farhan-ns.my.id/projects/greenara-d2c-mobile)** | `Greenara` · Flutter, GetX, Hive auth migration, Google Maps GPS, FCM deep-links, Google Play release |
 | **[LKS Kab. Bandung 2024 — Competition Spec & API](https://farhan-ns.my.id/projects/lks-bandung-2024-api)** | `SMK Telkom Bandung` · Official Jury & Problem Author, Laravel 11, Sanctum, Scribe OpenAPI/Postman docs |
 
-→ **[Browse all 12 case studies on farhan-ns.my.id](https://farhan-ns.my.id/#projects)** · [Bahasa Indonesia](https://farhan-ns.my.id/id#projects)
+→ **[Browse all 12 case studies on farhan-ns.my.id](https://farhan-ns.my.id/projects)** · [Bahasa Indonesia](https://farhan-ns.my.id/id/projects)
 
 ### § How I work
 
