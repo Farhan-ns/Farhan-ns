@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 168" width="840" height="168" role="img" aria-label="Farhanunnasih — Frontend &amp; Full-Stack Engineer">
+  <rect x="0.75" y="0.75" width="838.5" height="166.5" rx="6" fill="#f4f0e8" stroke="#d8d2c5" stroke-width="1.5" />
+  <rect x="24" y="0" width="64" height="2" fill="#8a5a2e" />
+
+  <!-- Subtle architectural contour & grid accent -->
+  <g fill="none" stroke="#8a5a2e" stroke-opacity="0.12" stroke-width="1">
+    <path d="M510 168 C545 122, 575 110, 612 88" />
+    <path d="M545 168 C568 134, 592 120, 612 104" />
+    <line x1="612" y1="22" x2="612" y2="146" stroke="#d8d2c5" stroke-opacity="1" />
+  </g>
+  <g fill="none" stroke="#c8c0b1" stroke-width="1">
+    <circle cx="806" cy="28" r="3" />
+    <line x1="784" y1="28" x2="800" y2="28" />
+    <line x1="806" y1="34" x2="806" y2="50" />
+  </g>
+
+  <!-- Embedded F monogram mark -->
+  <g transform="translate(32, 62)">
+    <rect width="46" height="46" fill="#ece6da" />
+    <rect x="3.5" y="3.5" width="39" height="39" fill="none" stroke="#cfc8b9" stroke-width="1.25" />
+    <path d="M15.8 34.5V12.2h15.1v2.9H19.8v6.8h9v2.9h-9v9.7h-4Z" fill="#8a5a2e" />
+  </g>
+
+  <!-- Left identity block -->
+  <text x="98" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8a5a2e">FRONTEND &amp; FULL-STACK ENGINEER · BANDUNG, ID (UTC+7)</text>
+  <text x="98" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.6" fill="#1c1915">Farhanunnasih</text>
+  <text x="98" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#524d45">React &amp; TypeScript interfaces · Laravel backends · Flutter apps built for production.</text>
+
+  <!-- Right folio metadata block -->
+  <text x="634" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#8a5a2e">FOLIO · 01</text>
+  <text x="634" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1c1915">Full-time remote &amp; freelance</text>
+  <text x="634" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#5b554c">farhan-ns.my.id</text>
+  <text x="634" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#777065">EN · Bahasa Indonesia</text>
+</svg>
