@@ -6,12 +6,12 @@
   </picture>
 </a>
 
-Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS workflow modules — shipping through unit tests, SonarQube quality gates, and Qualys security remediation. Previously Technical Lead and Full Stack Developer at **Cyberlabs**, delivering Laravel platforms, REST APIs, and Flutter apps to Google Play while running the developer training track across five cities.
+Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS workflow modules — shipping through unit tests, SonarQube quality gates, and Qualys security remediation. Previously Technical Lead and Full Stack Developer at **Cyberlabs**, delivering Laravel platforms, REST APIs, and Flutter apps to Google Play while running the industry training track for SMK/CS students and BMTI SMK programming teachers across five cities.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg">
-  <img alt="4+ years delivery · React, Laravel, Flutter · 15+ cohorts & 200+ devs · LKS '20 finalist to '24 jury" src="./assets/metrics-dark.svg" width="840">
+  <img alt="4+ years delivery · React, Laravel, Flutter · 15+ cohorts & 200+ learners · LKS '20 finalist to '24 jury" src="./assets/metrics-dark.svg" width="840">
 </picture>
 
 <picture>
@@ -36,7 +36,7 @@ Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS wor
 
 - **Remote engineering teams** — React/TypeScript & MapLibre GL JS workflows, unit testing, SonarQube quality gates, Qualys security remediation, and clear async iteration.
 - **Freelance & product clients** — End-to-end delivery from Figma/spec to production Laravel APIs, Filament/web dashboards, Flutter Play Store launches, Linux ops, and real bottleneck debugging.
-- **Mentoring & community** — Trained 200+ developers across 15+ cohorts in 5 Indonesian cities; returned to SMK Telkom Bandung as Official Jury & Problem Author for LKS Kab. Bandung 2024.
+- **Mentoring & community** — Mentored 200+ learners across 15+ cohorts in 5 Indonesian cities (SMK RPL/PPLG & university CS students, plus SMK programming teachers through the government BMTI program); returned to SMK Telkom Bandung as Official Jury & Problem Author for LKS Kab. Bandung 2024.
 
 ### § Stack
 

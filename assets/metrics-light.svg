@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 94" width="840" height="94" role="img" aria-label="Career highlights: 4+ years delivery, React Laravel Flutter, 15+ cohorts 200+ devs mentored, LKS 2020 finalist to 2024 jury">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 94" width="840" height="94" role="img" aria-label="Career highlights: 4+ years delivery, React Laravel Flutter, 15+ cohorts 200+ learners mentored, LKS 2020 finalist to 2024 jury">
   <rect x="0.75" y="0.75" width="838.5" height="92.5" rx="6" fill="#f4f0e8" stroke="#d8d2c5" stroke-width="1.5" />
 
   <!-- Column dividers -->
@@ -24,8 +24,8 @@
 
   <!-- Col 3 -->
   <text x="444" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#8a5a2e">MENTORING</text>
-  <text x="444" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1c1915">15+ cohorts · 200+ devs</text>
-  <text x="444" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b554c">Trained across 5 cities</text>
+  <text x="444" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1c1915">15+ cohorts · 200+ learners</text>
+  <text x="444" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#5b554c">Students &amp; SMK teachers · 5 cities</text>
 
   <!-- Col 4 -->
   <text x="654" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#8a5a2e">RECOGNITION</text>
