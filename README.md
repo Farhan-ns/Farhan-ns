@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Farhanunnasih — Frontend & Full-Stack Engineer" src="./assets/banner-dark.svg" width="840">
+    <img alt="Farhanunnasih — Full-Stack Software Engineer" src="./assets/banner-dark.svg" width="840">
   </picture>
 </a>
 
