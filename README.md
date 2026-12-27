@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Farhanunnasih — Full-Stack Software Engineer" src="./assets/banner-dark.svg" width="840">
+    <img alt="Farhanunnasih, Full-Stack Software Engineer" src="./assets/banner-dark.svg" width="840">
   </picture>
 </a>
 
-Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS workflow modules — shipping through unit tests, SonarQube quality gates, and Qualys security remediation. Previously Technical Lead and Full Stack Developer at **Cyberlabs**, delivering Laravel platforms, REST APIs, and Flutter apps to Google Play while running the industry training track for SMK/CS students and BMTI SMK programming teachers across five cities.
+Contracting at **PT KAI** on React 19, TypeScript, and MapLibre GL JS workflow modules under Vitest coverage, SonarQube quality gates, and Qualys security remediation. Former Technical Lead and Full-Stack Developer at **Cyberlabs**, delivering Laravel platforms, REST APIs, and Flutter apps to Google Play while running the training track for SMK/CS students and BMTI SMK programming teachers across five cities.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
@@ -25,27 +25,27 @@ Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS wor
 | Project | Scope & stack |
 | :--- | :--- |
 | **[Enterprise GIS & Asset Workflow Modules](https://farhan-ns.my.id/projects/enterprise-gis-asset-workflows)** | `PT KAI` · React, TypeScript, MapLibre GL JS, SonarQube, Qualys *(sanitized under NDA)* |
-| **[Production Web Platforms & OTP Queue Reliability](https://farhan-ns.my.id/projects/web-platforms-and-otp-queue)** | `PGN · BYD · Honda · Apotek Hidup Bahagia · Powerace` · Laravel Queues, Supervisor, ModSecurity/OAuth triage, Google Maps |
-| **[Event Ticketing & QR Check-In Platform](https://farhan-ns.my.id/projects/event-ticketing-qr-platform)** | `SBY Art Exhibition & multi-brand events` · Laravel, Filament, Flutter QR scanner, WhatsApp/email ticketing |
+| **[Production Web Platforms & OTP Queue Reliability](https://farhan-ns.my.id/projects/web-platforms-and-otp-queue)** | `Pertamina · BYD · Nusantara International Forum · Honda · Apotek Hidup Bahagia · Powerace` · Laravel Queues, Supervisor, ModSecurity/OAuth triage, Google Maps |
+| **[Event Ticketing & QR Check-In Platform](https://farhan-ns.my.id/projects/event-ticketing-qr-platform)** | `Pertamina (800+ guests) · BYD · Honda · EKRAF & more` · Laravel 12, React 19/Inertia, Filament 3, atomic VIP seating, Flutter ML Kit QR scanner |
 | **[Greenara D2C Mobile Commerce](https://farhan-ns.my.id/projects/greenara-d2c-mobile)** | `Greenara` · Flutter, GetX, Hive auth migration, Google Maps GPS, FCM deep-links, Google Play release |
-| **[LKS Kab. Bandung 2024 — Competition Spec & API](https://farhan-ns.my.id/projects/lks-bandung-2024-api)** | `SMK Telkom Bandung` · Official Jury & Problem Author, Laravel 11, Sanctum, Scribe OpenAPI/Postman docs |
+| **[LKS Kab. Bandung 2024: Competition Spec & API](https://farhan-ns.my.id/projects/lks-bandung-2024-api)** | `SMK Telkom Bandung` · Official Jury & Problem Author, Laravel 11, Sanctum, Scribe OpenAPI/Postman docs |
 
 → **[Browse all 12 case studies on farhan-ns.my.id](https://farhan-ns.my.id/projects)** · [Bahasa Indonesia](https://farhan-ns.my.id/id/projects)
 
 ### § How I work
 
-- **Remote engineering teams** — React/TypeScript & MapLibre GL JS workflows, unit testing, SonarQube quality gates, Qualys security remediation, and clear async iteration.
-- **Freelance & product clients** — End-to-end delivery from Figma/spec to production Laravel APIs, Filament/web dashboards, Flutter Play Store launches, Linux ops, and real bottleneck debugging.
-- **Mentoring & community** — Mentored 200+ learners across 15+ cohorts in 5 Indonesian cities (SMK RPL/PPLG & university CS students, plus SMK programming teachers through the government BMTI program); returned to SMK Telkom Bandung as Official Jury & Problem Author for LKS Kab. Bandung 2024.
+- **Remote engineering teams:** Join existing codebases with unit tests, PR merge gates, security remediation, and async documentation from spec through UAT.
+- **Freelance & product clients:** Take specs or Figma files to shipped web and mobile releases, handle Linux deployment, and debug production bottlenecks.
+- **Mentoring & community:** Run hands-on cohorts with isolated staging environments, live task boards, PR merge gates, and panel reviews for SMK/CS students and BMTI teachers.
 
 ### § Stack
 
 | Domain | Technologies & practices |
 | :--- | :--- |
-| **Frontend** | React · TypeScript · Next.js · Tailwind CSS · MapLibre GL JS · WCAG 2.2 AA Accessibility |
-| **Backend** | Laravel · PHP · Filament · REST APIs · Sanctum · MySQL · Queues & Scheduler · DomPDF / Browsershot / FPDI |
-| **Mobile** | Flutter · GetX · Hive · Google Maps · Firebase Push (FCM) · Google Play deployment |
-| **Quality & Ops** | Git & GitLab · SonarQube · Qualys · Linux & Supervisor · ModSecurity / OAuth triage · Unit testing |
+| **Frontend** | React · TypeScript · Next.js · Tailwind CSS · MapLibre GL JS · GeoServer WFS · TanStack Query · Zustand · Vite · Ant Design · ECharts · WCAG 2.2 AA Accessibility |
+| **Backend** | Laravel · PHP · Filament · Inertia.js · Livewire · REST APIs · Sanctum · Strapi.js · OpenAPI (Scribe) · MySQL · Queues & Scheduler · Browsershot / FPDI |
+| **Mobile** | Flutter · Dart · BLoC · GetX · GoRouter · Hive · Google Maps · Firebase Push (FCM) · Google OAuth · Google ML Kit · Google Play deployment |
+| **Quality & Ops** | Vitest & Testing Library · Pest · SonarQube · Qualys VA · Laravel Telescope · Git & GitLab · Linux & Supervisor · Jira & Trello |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
@@ -53,4 +53,4 @@ Currently contracting at **PT KAI** on React, TypeScript, and MapLibre GL JS wor
   <img alt="" src="./assets/rule-dark.svg" width="840">
 </picture>
 
-[farhan-ns.my.id](https://farhan-ns.my.id) · [Bahasa Indonesia](https://farhan-ns.my.id/id) · [Resume (PDF)](https://farhan-ns.my.id/resume.pdf) · [LinkedIn](https://linkedin.com/in/farhan-ns) · [WhatsApp](https://wa.me/628591068220089) · [contact@farhan-ns.my.id](mailto:contact@farhan-ns.my.id)
+[farhan-ns.my.id](https://farhan-ns.my.id) · [Bahasa Indonesia](https://farhan-ns.my.id/id) · [Resume (PDF)](https://farhan-ns.my.id/farhanunnasih-resume.pdf) · [LinkedIn](https://linkedin.com/in/farhan-ns) · [WhatsApp](https://wa.me/628591068220089) · [contact@farhan-ns.my.id](mailto:contact@farhan-ns.my.id)
