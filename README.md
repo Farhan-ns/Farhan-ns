@@ -45,7 +45,7 @@ Contracting at **PT KAI** on React 19, TypeScript, and MapLibre GL JS workflow m
 | **Frontend** | React · TypeScript · Next.js · Tailwind CSS · MapLibre GL JS · GeoServer WFS · TanStack Query · Zustand · Vite · Ant Design · ECharts · WCAG 2.2 AA Accessibility |
 | **Backend** | Laravel · PHP · Filament · Inertia.js · Livewire · REST APIs · Sanctum · Strapi.js · OpenAPI (Scribe) · MySQL · Queues & Scheduler · Browsershot / FPDI |
 | **Mobile** | Flutter · Dart · BLoC · GetX · GoRouter · Hive · Google Maps · Firebase Push (FCM) · Google OAuth · Google ML Kit · Google Play deployment |
-| **Quality & Ops** | Vitest & Testing Library · Pest · SonarQube · Qualys VA · Laravel Telescope · Git & GitLab · Linux & Supervisor · Jira & Trello |
+| **Quality & Ops** | Vitest & Testing Library · Pest · SonarQube · Qualys VA & Trivy (SBOM) · Laravel Telescope · Git, GitLab & GitHub Actions · Linux & Supervisor · Jira & Trello |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/rule-dark.svg">
