@@ -6,7 +6,7 @@
   </picture>
 </a>
 
-Contracting at **PT KAI** on React 19, TypeScript, and MapLibre GL JS workflow modules under Vitest coverage, SonarQube quality gates, and Qualys security remediation. Former Technical Lead and Full-Stack Developer at **Cyberlabs**, delivering Laravel platforms, REST APIs, and Flutter apps to Google Play while running the training track for SMK/CS students and BMTI SMK programming teachers across five cities.
+Contracting at **PT KAI** on React 19, TypeScript, and MapLibre GL JS workflow modules under Vitest coverage, SonarQube quality gates, and Qualys remediation. Before that, I worked as Technical Lead and Full-Stack Developer at **Cyberlabs**, shipping Laravel platforms, REST APIs, and Flutter apps to Google Play. Alongside product delivery there, I ran the training track for SMK/CS students and BMTI SMK programming teachers across five cities.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
@@ -34,9 +34,8 @@ Contracting at **PT KAI** on React 19, TypeScript, and MapLibre GL JS workflow m
 
 ### § How I work
 
-- **Remote engineering teams:** Join existing codebases with unit tests, PR merge gates, security remediation, and async documentation from spec through UAT.
+- **Remote engineering teams:** Join existing codebases with unit tests, PR merge gates, security remediation, and async docs from spec through UAT.
 - **Freelance & product clients:** Take specs or Figma files to shipped web and mobile releases, handle Linux deployment, and debug production bottlenecks.
-- **Mentoring & community:** Run hands-on cohorts with isolated staging environments, live task boards, PR merge gates, and panel reviews for SMK/CS students and BMTI teachers.
 
 ### § Stack
 
