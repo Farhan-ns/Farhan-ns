@@ -52,4 +52,4 @@ Contracting at **PT KAI** on React 19, TypeScript, and MapLibre GL JS workflow m
   <img alt="" src="./assets/rule-dark.svg" width="840">
 </picture>
 
-[farhan-ns.my.id](https://farhan-ns.my.id) · [Bahasa Indonesia](https://farhan-ns.my.id/id) · [Resume (PDF)](https://farhan-ns.my.id/farhanunnasih-resume.pdf) · [LinkedIn](https://linkedin.com/in/farhan-ns) · [WhatsApp](https://wa.me/628591068220089) · [contact@farhan-ns.my.id](mailto:contact@farhan-ns.my.id)
+[farhan-ns.my.id](https://farhan-ns.my.id) · [Bahasa Indonesia](https://farhan-ns.my.id/id) · [Resume (PDF)](https://farhan-ns.my.id/farhanunnasih-resume.pdf) · [LinkedIn](https://linkedin.com/in/farhan-ns) · [WhatsApp](https://wa.me/62859106822089) · [contact@farhan-ns.my.id](mailto:contact@farhan-ns.my.id)
